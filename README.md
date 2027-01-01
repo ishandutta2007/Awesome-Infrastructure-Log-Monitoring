@@ -1,6 +1,6 @@
 # Awesome-Infrastructure-Log-Monitoring
 
-# Top Infrastructure & Log Monitoring Ecosystem
+## Top Infrastructure & Log Monitoring Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Host Metrics, Log Aggregation & Self-Hosted Observability Platforms*  
