@@ -1,12 +1,20 @@
-# Awesome-Infrastructure-Log-Monitoring
+![Awesome Infrastructure & Log Monitoring Banner](assets/banner.svg)
 
-## Top Infrastructure & Log Monitoring Ecosystem
+# Awesome Infrastructure & Log Monitoring
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Host Metrics, Log Aggregation & Self-Hosted Observability Platforms*  
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+## 🌐 Curated Infrastructure Monitoring, Log Management & Observability Ecosystem
+
+**Curated List of SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on Host Metrics, Log Aggregation, Kubernetes Monitoring & Self-Hosted Observability*  
 **Last updated: March 2026**
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Infrastructure & Log Monitoring**. These tools collect, store, and query the two highest-volume telemetry signals—host and network metrics alongside application and system logs—so operators can detect capacity issues, troubleshoot outages, and correlate a metric spike with the log lines that explain it.
+This repository tracks the leading **SaaS observability platforms** and **open-source infrastructure & log monitoring tools** on GitHub. These solutions collect, store, and query high-volume telemetry—combining server and Kubernetes host metrics with application and system log aggregation—so SREs, DevOps engineers, and IT operations teams can detect capacity bottlenecks, troubleshoot outages, and correlate metric spikes with root-cause log lines.
 
 **Examples** include Elastic Observability, Datadog, New Relic, Dynatrace, Grafana Cloud, LogicMonitor, SolarWinds Observability, Sumo Logic, Sematext, Checkmk, and their open-source equivalents (the category leaders and notable projects).
 
@@ -14,67 +22,73 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
-- **[Elastic Observability](https://www.elastic.co/observability)**  
-  **Unified logs, metrics, and traces on one backend**—ingests all operational and business telemetry and correlates for faster root cause detection [citation:1]. **Logs**: Streams provides a simple way to organize, parse, and manage logs at ingest—send all logs to a single stream and let Streams handle partitioning, parsing, retention, and data quality [citation:12]. **Metrics**: Lens provides a metrics-driven view of hosts and services [citation:1]. **Query**: **ES|QL** transforms, enriches, and simplifies data investigations; **TS source command** enables time series semantics with `STATS` aggregations [citation:12]. **ML**: anomaly detection and spike detection in time series data [citation:1]. **OpenTelemetry**: managed OTLP endpoint for zero-management observability—one endpoint for all signals [citation:12]. **Best for**: teams wanting logs and metrics in one backend with native PromQL and AI-assisted log parsing—accepting that some features require Platinum/Enterprise subscriptions.
+The global infrastructure and log monitoring market is valued at approximately **$30B–$35B+**, driven by cloud-native adoption, Kubernetes sprawl, and AI-assisted observability. The sector is **moderately fragmented**, with a handful of large multi-billion-dollar platform leaders (Datadog, Dynatrace, Elastic) alongside specialized log analytics, hybrid IT, and open-source alternatives competing on cost predictability and deployment flexibility.
 
-- **[Datadog](https://www.datadoghq.com/)**  
-  **Modular observability with host-based infrastructure and ingest-plus-index log pricing**—**Infrastructure Monitoring starts at $15/host/month** (annual) or **$18 on-demand**; includes 15-month metric retention and **100 custom metrics per host** on Pro [citation:2][citation:13]. **Log Management**: **$0.10/GB ingested**, plus **$1.70 per million indexed events** at 15-day retention (**$1.27 at 7-day**); **Flex Storage $0.05/million events stored/month** for long-term retention without rehydration [citation:2][citation:13]. **Critical cost drivers**: **on-demand overages cost 50% more** than contracted rates; **high-cardinality tags** generate large volumes of billable data; **container sprawl** leads to unexpected increases as hourly usage tracking scales [citation:2][citation:13]. **Free tier**: up to **5 hosts** with **1-day metric retention**—Infrastructure Monitoring only [citation:2]. **Best for**: cloud-native teams wanting the broadest product range—accepting that costs climb fastest on add-ons, custom metrics, and extended retention.
+## ☁️ SaaS/Hosted Platforms
 
-- **[New Relic](https://newrelic.com/pricing)**  
-  **Usage-based pricing with no per-host charges**—**100 GB/month free ingest**, one full-platform user, unlimited free basic users, no credit card required [citation:3][citation:14]. **Ingest beyond free allowance**: **$0.40/GB original** or **$0.60/GB Data Plus**; EU data center adds **$0.05/GB** [citation:3][citation:14]. **User pricing**: Basic **$0**; Core **$49/user**; Full platform **$99/user on Standard** (after $10 first user) or **$349/user annually on Pro**; **Pro and Enterprise can choose full consumption pricing with no user licenses** [citation:3][citation:14]. **What's included**: logs, traces, metrics, events, and errors all land in **one telemetry data platform**, queryable with **one language**, covered by the same ingest-based pricing—turning on log collection adds gigabytes to the same bill, not a new line item [citation:14]. **Savings plans**: annual or multi-year pool of funds with **automatic rollover of unused funds for up to 12 months**—unique among observability vendors [citation:3]. **Best for**: teams wanting one meter for all telemetry with a generous free tier—accepting that ingest dominates at high volume and user fees dominate at low volume with full-platform users.
+| Platform | Best For & Key Capabilities | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Datadog](https://www.datadoghq.com/)** | Cloud-native teams wanting broad modular observability across host metrics, logs ($0.10/GB ingested + $1.70/M indexed), and APM. | $15/host/mo (Infrastructure Pro, annual) | Free forever up to 5 hosts with 1-day metric retention | ~$40B+ market cap (~$2.7B ARR) |
+| **[Dynatrace](https://www.dynatrace.com/pricing/)** | Enterprise full-stack observability with Davis AI root-cause analysis, Kubernetes monitoring, and transparent rate-card drawdowns. | $0.01/hr/host (Foundation) or $0.04/hr/host (Infra) | 15-day free trial, full platform access, no CC required | ~$15B+ market cap (~$1.7B ARR) |
+| **[Elastic Observability](https://www.elastic.co/observability)** | Unified logs, metrics, and traces on one backend with ES\|QL, Streams, Lens, ML anomaly detection, and managed OTLP endpoint. | $95/mo (Elastic Cloud Standard) | 14-day free trial, full Elastic Cloud features, no CC required | ~$10B+ market cap (~$1.4B ARR) |
+| **[New Relic](https://newrelic.com/pricing)** | One telemetry data platform and one ingest meter for logs, traces, metrics, and events with NRQL and rollover savings plans. | $0.40/GB ingest + $49/user/mo (Core) | Free forever: 100 GB/mo ingest, 1 full-platform user, unlimited basic users | $6.5B valuation |
+| **[Grafana Cloud](https://grafana.com/pricing/)** | Open-source-rooted LGTM stack with Adaptive Metrics (up to 80% optimization) and Adaptive Logs (up to 50% optimization). | $19/mo + $6.50/1k metric series (Pro) | Free forever: 10k active series, 50 GB logs/mo, 14-day retention | $6B+ valuation (~$250M+ ARR) |
+| **[SolarWinds Observability](https://www.solarwinds.com/observability)** | Hybrid enterprise observability with both SaaS and self-hosted node-based deployment options. | $471.99/mo (App Obs) or $5,914.99/yr (Self-Hosted A25) | 30-day free trial, full observability features | ~$2.5B+ market cap (~$800M rev) |
+| **[LogicMonitor](https://www.logicmonitor.com/)** | Hybrid Unit (HU) licensing across on-prem, cloud IaaS/PaaS, Kubernetes, and OTel metrics with AI-assisted alerting. | ~$22/resource/mo (LM Essentials, annual) | 14-day free trial, full platform access | ~$2.4B valuation (~$200M+ ARR) |
+| **[Sumo Logic](https://www.sumologic.com/pricing/)** | Cloud-native SIEM and log analytics using Flex Credits with $0 ingest fees and no overage penalties. | $3.14/TB scanned (Flex Credits) | Free forever up to 500 MB/day logs, 7-day retention | $1.7B valuation |
+| **[Checkmk](https://checkmk.com/pricing)** | Service-based infrastructure monitoring with 2,000+ integrations, automatic discovery, and distributed monitoring. | €190/mo (Pro, annual, ~€1.90/host) | Free forever Community edition up to ~100 hosts, 2,000+ integrations | ~$50M+ est. rev |
+| **[Sematext](https://sematext.com/)** | Predictable log management with fixed receive rate ($0.10/GB) and pipeline processors to filter noise before storage. | $0.10/GB received + $1.45/GB-mo storage | Free forever: 500 MB/day logs (7-day retention), 3 hosts | ~$10M+ est. rev |
 
-- **[Dynatrace](https://www.dynatrace.com/pricing/)**  
-  **Platform Subscription with annual commitment and transparent rate card**—make one annual commitment at the platform level and draw down at rate-card pricing [citation:4]. **Infrastructure Monitoring**: **$0.01/hour for any size host** (Foundation & Discovery—basic health, filesystem, OS services) and **$0.04/hour for any size host** (process, disk, memory, network analysis; **4.4M custom metric data points included**) [citation:4][citation:15]. **Full-Stack Monitoring**: **$0.01 per memory-GiB-hour** adds APM, root-cause analysis, code-level profiling, Kubernetes Platform Monitoring; includes **67 GiB trace volume** and **21M custom metric data points** [citation:4]. **Containers**: **$0.002/hour per pod** [citation:4]. **Log Analytics**: **$0.20/GiB ingest**, **$0.0007/GiB-day retain**, **$0.0035/GiB-scanned** query; retention extendable to **10 years** [citation:15]. **On-demand usage**: if you exceed commitment, continue on demand at rates on your order form [citation:4]. **Best for**: enterprises wanting infrastructure observability integrated with full-stack APM under a single annual commitment—accepting commitment-based consumption.
+## 🛠️ Open-Source GitHub Projects
 
-- **[Grafana Cloud](https://grafana.com/pricing/)**  
-  **Managed LGTM stack with $19/month platform fee**—**Free tier**: **10k active series** (metrics), **50 GB ingested** (logs), **14-day retention**, community support [citation:5]. **Pro**: **Metrics $6.50/1k series** (as low as **$3/1k** with annual commit), **Logs $0.050/GB process + $0.400/GB write + $0.100/GB retain**, **13 months metrics retention**, **30 days logs retention**, 8×5 email support [citation:5]. **Adaptive Telemetry**: **Adaptive Metrics** eliminates unused time series—**up to 80% optimization**; **Adaptive Logs** identifies commonly ingested patterns and recommends dropping unused telemetry—**up to 50% ingest optimization** [citation:5]. **Enterprise**: starts at **$25,000/year spend commit** with custom retention, premium support, and deployment flexibility (Public Cloud, Federal Cloud, or Bring Your Own Cloud) [citation:5]. **Best for**: teams wanting a fully open-source-rooted stack with published per-GB and per-series rates—accepting 14-day retention on free tier.
+- **[Netdata](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
+  **Real-time, per-second infrastructure monitoring and troubleshooting**—zero-configuration auto-discovery for systems, containers, and applications with low-overhead local dashboards.
 
-- **[LogicMonitor](https://www.logicmonitor.com/)**  
-  **Hybrid Unit (HU) licensing across three packages**—**On-prem resource**: 1 resource = 1 HU; **Cloud PaaS**: **7 resources = 1 HU**; **OpenTelemetry metrics**: **100 GB = 1 HU**; **Cloud cost analysis**: **$6,000 analyzed = 1 HU** [citation:6]. **Packages**: **LM Essentials**, **LM Advanced**, **LM Signature**—each bundles a unified platform under a single license, with AI credit allowances scaling by package [citation:6]. **Example**: 120 on-prem devices + 120 cloud IaaS + 10 PaaS + 20 K8s pods + 10 APs + 200 GB OTel metrics + $12,000 cloud cost analysis = **274 HUs** [citation:6]. **Best for**: organizations wanting flexible hybrid resource units across on-prem, cloud, and Kubernetes—accepting that HU calculation requires careful resource inventory.
+- **[Elasticsearch](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
+  **Distributed search and analytics engine**—the open-source core beneath Elastic Observability. Stores and queries logs, metrics, and traces with **ES|QL** piped query language for fast investigations.
 
-- **[SolarWinds Observability](https://www.solarwinds.com/observability)**  
-  **Hybrid observability with SaaS and self-hosted options**—**Self-Hosted Advanced A25** (up to 25 nodes) listed at **$5,914.99** for 1-year subscription . **CDW listings**: Application Observability **$471.99** for 1 application instance/month; larger self-hosted deployments range from **$10,763.99** to **$964,429.99** depending on node count and tier . **Best for**: organizations wanting a proven enterprise vendor with broad monitoring module coverage—accepting that self-hosted licensing requires careful sizing.
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+  **Visualization and dashboarding layer for metrics and logs**—connects to Prometheus/Mimir, Loki, Elasticsearch, and dozens of other data sources.
 
-- **[Sumo Logic](https://www.sumologic.com/pricing/)**  
-  **Cloud-native SIEM and observability with Flex Credits**—**$0 ingest**, unlimited users, cloud-scale, **100% indexed data immediately available** [citation:8]. **Pricing model**: credits as a flexible value pool across platform features—**no overage penalties from ingest spikes** [citation:8]. **Example**: **$3.14 per TB scanned** at 500–750 GB ingested per scan [citation:8]. **Best for**: security operations teams wanting SIEM with predictable credit-based pricing—accepting that scanned-data pricing rewards query efficiency.
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+  **Cloud-native metrics and alerting toolkit**—CNCF graduated, Apache 2.0. Pull-based `/metrics` scraping with local TSDB (~1–2 bytes/sample) and PromQL.
 
-- **[Sematext](https://sematext.com/)**  
-  **Log management with fixed receive rate and tiered storage pricing**—**$0.1/GB received** regardless of plan, daily volume, or retention [citation:9]. **Storage prices vary** across plans, daily log volumes, and retention periods [citation:9]. **Daily Volume plan** is a benchmark for cost per GB, not a strict limit—exceeding it adds to monthly cost at the selected tier's $/GB rate; **Max Daily Volume** can reject logs above a specified limit [citation:9]. **Example**: 10 GB/day plan at **$1.45/GB-month** = **$500.01/month**; suggested 5 GB/day plan at **$1.67/GB-month** = **$320.22/month** (35.96% cheaper) [citation:9]. **Best for**: teams wanting predictable log management with pipeline processors to filter noise before storage—accepting that daily volume selection directly impacts per-GB cost.
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+  **Horizontally scalable, Prometheus-inspired log aggregation system**—indexes only metadata labels rather than full-text log lines for cost-effective storage.
 
-- **[Checkmk](https://checkmk.com/pricing)**  
-  **Service-based pricing with Community, Pro, and Ultimate editions**—**Community free forever**: **2,000+ pre-built integrations**, scalable to **~100 hosts**, community support [citation:10]. **Pro €190/month** (billed annually, ~€1.90/host): up to **80% more resource efficient**, advanced analytics and reporting, distributed monitoring, 8×5 professional support, synthetic monitoring [citation:10]. **Ultimate €275/month** (~€2.75/host): full-stack observability, advanced security compliance, advanced cloud integrations, automated mass rollouts, 10×5 support [citation:10]. **Pricing units**: **Services** for Infrastructure Monitoring (any individual aspect of a host—file system, hardware sensor, switch port, CPU metric); **Custom metrics** for Application Observability (unique data series via OpenTelemetry); **Synthetic tests** for Synthetic Monitoring [citation:10]. **Hosts average ~30 services each**—pricing scales with monitoring depth, not host count [citation:10]. **Best for**: teams wanting service-based pricing that aligns cost with monitoring depth—Community edition is genuinely free forever with 2,000+ integrations.
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+  **OpenTelemetry-native observability platform**—backed by ClickHouse to unify logs, metrics, traces, and exceptions in one open-source store.
 
-## Open-Source GitHub Projects
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+  **High-performance observability data pipeline**—built in Rust by Datadog to collect, transform, and route logs and metrics at massive scale.
 
-- **[Checkmk Community](https://github.com/Checkmk/checkmk)**  
-  **Free forever open-source infrastructure monitoring**—**2,000+ pre-built integrations**, scalable to **~100 hosts**, community support [citation:10]. **Service-based model**: a service is any individual aspect of a host—file system, hardware sensor, switch port, or CPU metric [citation:10]. **Best for**: small to mid-sized infrastructures wanting automatic discovery without per-host pricing—accepting that Pro and Ultimate editions add advanced analytics, distributed monitoring, and professional support.
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+  **Single-binary observability platform**—uses Parquet columnar storage and object storage for significantly lower log and metric storage costs.
 
-- **[Elasticsearch (open source)](https://github.com/elastic/elasticsearch)**  
-  **Distributed search and analytics engine**—the open-source core beneath Elastic Observability [citation:1]. **Logs and metrics**: stores and queries logs, metrics, and traces; **ES|QL** provides a piped query language for investigations [citation:12]. **Best for**: teams wanting logs and metrics in one engine—accepting that the fastest metrics features and managed OTLP endpoint are in Elastic Cloud.
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+  **Community-driven, Apache-2.0 search and analytics suite**—forked from Elasticsearch 7.10.2 for permissive open-source log analytics and observability.
 
-- **[Prometheus (open source)](https://github.com/prometheus/prometheus)**  
-  **Cloud-native metrics and alerting toolkit**—CNCF graduated, Apache 2.0. **Pull-based model**: scrapes `/metrics` endpoints; local TSDB with ~1–2 bytes per sample; 15-day default retention. **Best for**: Kubernetes and microservices environments where dynamic workloads change constantly—accepting that long-term retention requires remote storage.
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+  **Lightweight, high-speed telemetry agent**—CNCF graduated log, metric, and trace processor and forwarder written in C for edge and Kubernetes environments.
 
-- **[Grafana (open source)](https://github.com/grafana/grafana)**  
-  **Visualization layer for metrics and logs**—connects to Prometheus/Mimir, Loki, and dozens of other sources. **Best for**: teams wanting dashboards on top of collected telemetry—accepting that you assemble and operate the backend.
+- **[Zabbix](https://github.com/zabbix/zabbix)** [![GitHub stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
+  **Enterprise-class open-source monitoring**—tracks servers, network devices, VMs, and cloud services with flexible alerting and auto-remediation.
 
-### Additional Strong Open-Source Options
-
-- **OpenSearch** — Community-driven, Apache-2.0 search and analytics suite—forked from Elasticsearch 7.10.2. **Best for**: teams requiring permissive open-source licensing with Elasticsearch-compatible query DSL.
-- **OpenObserve** — Single-binary observability platform with Parquet columnar storage—claimed **140× lower storage cost than Elasticsearch**. **Best for**: teams wanting logs, metrics, and traces in one binary—accepting AGPL licensing.
-- **SigNoz** — OpenTelemetry-native APM with ClickHouse backing—logs, metrics, traces, and exceptions in one store. **Best for**: teams wanting a unified OTel-native backend—accepting ClickHouse operational ownership.
+- **[Checkmk Community](https://github.com/Checkmk/checkmk)** [![GitHub stars](https://img.shields.io/github/stars/Checkmk/checkmk?style=social&color=white)](https://github.com/Checkmk/checkmk/stargazers)  
+  **Free forever open-source infrastructure monitoring**—2,000+ pre-built integrations, scalable to ~100 hosts, with automatic service discovery.
 
 **Frameworks for building custom systems**: For **free infrastructure monitoring with 2,000+ integrations**, **Checkmk Community** is genuinely free forever—scalable to ~100 hosts with service-based pricing [citation:10]. For **logs and metrics in one backend**, **Elasticsearch** provides the open-source core beneath Elastic Observability—with ES|QL for investigations [citation:1][citation:12]. For **cloud-native metrics with PromQL**, **Prometheus** is the standard—accepting that long-term retention requires remote storage. For **visualization on top of collected telemetry**, **Grafana** connects to Prometheus/Mimir and Loki—accepting that you assemble and operate the backend. **No open-source project matches Dynatrace's Davis AI root-cause analysis** or **Datadog's broad product range**—those are commercial platform capabilities.
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -83,7 +97,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - **Infrastructure monitoring vs. log management are converging but priced differently**: Datadog charges **per host** for infrastructure and **per GB ingested plus per million indexed events** for logs [citation:2][citation:13]. New Relic charges **one ingest meter** for logs, metrics, and traces—turning on log collection adds gigabytes to the same bill, not a new line item [citation:14]. Dynatrace charges **per host-hour** for infrastructure and **per GiB** for log analytics [citation:4][citation:15]. Choose based on whether you want one meter or separate signal pricing.
@@ -93,6 +107,18 @@ Star the repo if you find it useful!
 - **Grafana Cloud's Adaptive Telemetry optimizes cost**: **Adaptive Metrics** eliminates unused time series—**up to 80% optimization**; **Adaptive Logs** recommends dropping unused telemetry—**up to 50% ingest optimization** [citation:5]. **Enterprise** starts at **$25,000/year spend commit** [citation:5].
 - **Sematext's daily volume selection directly impacts per-GB cost**: Selecting the right Daily Volume tier ensures the most cost-effective $/GB rate—**$0.1/GB received** is fixed, but storage rates vary by plan and retention [citation:9]. **Max Daily Volume** can reject logs above a specified limit [citation:9].
 - **Checkmk Community is genuinely free forever**: **2,000+ pre-built integrations**, scalable to **~100 hosts**, community support—no feature held back for a paid edition [citation:10]. **Pro** adds up to **80% more resource efficiency**, distributed monitoring, and 8×5 support [citation:10].
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Infrastructure-Log-Monitoring&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Infrastructure-Log-Monitoring&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Infrastructure & Log Monitoring**! If you found this curated list helpful, please **star**, **fork**, and **share** the repository with your team.
+
+[![Buy me a coffee / Sponsor](https://img.shields.io/badge/Sponsor-ishandutta2007-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
