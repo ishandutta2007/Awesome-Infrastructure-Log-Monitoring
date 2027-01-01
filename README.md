@@ -50,40 +50,40 @@ The global infrastructure and log monitoring market is valued at approximately *
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Netdata](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
+- **[Netdata](https://github.com/netdata/netdata)** [![GitHub_Stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   **Real-time, per-second infrastructure monitoring and troubleshooting**—zero-configuration auto-discovery for systems, containers, and applications with low-overhead local dashboards.
 
-- **[Elasticsearch](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
+- **[Elasticsearch](https://github.com/elastic/elasticsearch)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
   **Distributed search and analytics engine**—the open-source core beneath Elastic Observability. Stores and queries logs, metrics, and traces with **ES|QL** piped query language for fast investigations.
 
-- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   **Visualization and dashboarding layer for metrics and logs**—connects to Prometheus/Mimir, Loki, Elasticsearch, and dozens of other data sources.
 
-- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
   **Cloud-native metrics and alerting toolkit**—CNCF graduated, Apache 2.0. Pull-based `/metrics` scraping with local TSDB (~1–2 bytes/sample) and PromQL.
 
-- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
   **Horizontally scalable, Prometheus-inspired log aggregation system**—indexes only metadata labels rather than full-text log lines for cost-effective storage.
 
-- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub_Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
   **OpenTelemetry-native observability platform**—backed by ClickHouse to unify logs, metrics, traces, and exceptions in one open-source store.
 
-- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   **High-performance observability data pipeline**—built in Rust by Datadog to collect, transform, and route logs and metrics at massive scale.
 
-- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   **Single-binary observability platform**—uses Parquet columnar storage and object storage for significantly lower log and metric storage costs.
 
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   **Community-driven, Apache-2.0 search and analytics suite**—forked from Elasticsearch 7.10.2 for permissive open-source log analytics and observability.
 
-- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
   **Lightweight, high-speed telemetry agent**—CNCF graduated log, metric, and trace processor and forwarder written in C for edge and Kubernetes environments.
 
-- **[Zabbix](https://github.com/zabbix/zabbix)** [![GitHub stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
+- **[Zabbix](https://github.com/zabbix/zabbix)** [![GitHub_Stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
   **Enterprise-class open-source monitoring**—tracks servers, network devices, VMs, and cloud services with flexible alerting and auto-remediation.
 
-- **[Checkmk Community](https://github.com/Checkmk/checkmk)** [![GitHub stars](https://img.shields.io/github/stars/Checkmk/checkmk?style=social&color=white)](https://github.com/Checkmk/checkmk/stargazers)  
+- **[Checkmk Community](https://github.com/Checkmk/checkmk)** [![GitHub_Stars](https://img.shields.io/github/stars/Checkmk/checkmk?style=social&color=white)](https://github.com/Checkmk/checkmk/stargazers)  
   **Free forever open-source infrastructure monitoring**—2,000+ pre-built integrations, scalable to ~100 hosts, with automatic service discovery.
 
 **Frameworks for building custom systems**: For **free infrastructure monitoring with 2,000+ integrations**, **Checkmk Community** is genuinely free forever—scalable to ~100 hosts with service-based pricing [citation:10]. For **logs and metrics in one backend**, **Elasticsearch** provides the open-source core beneath Elastic Observability—with ES|QL for investigations [citation:1][citation:12]. For **cloud-native metrics with PromQL**, **Prometheus** is the standard—accepting that long-term retention requires remote storage. For **visualization on top of collected telemetry**, **Grafana** connects to Prometheus/Mimir and Loki—accepting that you assemble and operate the backend. **No open-source project matches Dynatrace's Davis AI root-cause analysis** or **Datadog's broad product range**—those are commercial platform capabilities.
